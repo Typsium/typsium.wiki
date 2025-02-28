@@ -1,5 +1,5 @@
 # Methods and variables:
-Methods should explain what they do, no single letter or two letter methods.
+Methods should explain what they do, no single letter or two letter methods. Methods that draw something in a CeTZ canvas should have a uniform naming. I would like to suggest a -canvas suffix, but I already saw it in some packages that draw- is more common.
 
 Use **kebab-case** instead of snake_case or camelCase. All names should be lowercase.
 When more than two arguments -> split arguments into one per line like this:
